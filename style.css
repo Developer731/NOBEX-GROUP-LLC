@@ -1,0 +1,146 @@
+@font-face{
+    font-family: font1;
+    src: url(./fonts/AnnieUseYourTelescope-Regular.ttf);
+}
+
+@font-face{
+    font-family: font2;
+    src: url(./fonts/Montserrat-VariableFont_wght.ttf);
+}
+
+@font-face{
+    font-family: font3;
+    src: url(./fonts/GoogleSansFlex-VariableFont_GRAD\,ROND\,opsz\,slnt\,wdth\,wght.ttf);
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+input{
+    font-size: 18px;
+    font-family: font3;
+    padding: 8px 10px;
+    border-radius: 100px;
+    border: 1px solid black;
+}
+
+.radio{
+    font-size: 15px;
+    font-family: font2;
+}
+
+p{
+    font-size: 15px;
+    font-family: font3;
+    margin: 0;
+    color: red;
+}
+
+header{
+    padding-right: 50px;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+
+header h2{
+    font-size: 18px;
+    font-family: font3;
+    font-weight: 500;
+    color: rgb(34, 118, 202);
+    text-align: end;
+}
+
+.conteiner{
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+}
+
+.conteiner h1{
+    font-family: font2;
+    font-weight: 700;
+    margin: 10px 0 40px 0;
+}
+
+.conteiner h2{
+    font-size: 18px;
+    font-family: font3;
+    font-weight: 500;
+    margin: 0;
+}
+
+.conteiner h3{
+    font-size: 15px;
+    font-family: font3;
+    font-weight: 400;
+    margin: 0;
+}
+
+.div2{
+    width: 1323px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.div2 div{
+    width: 100%;
+}
+
+.inp3{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.inp4{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#productname{
+    width: 1300px;
+}
+
+#quantity{
+    width: 637px;
+}
+
+#quality{
+    width: 637px;
+}
+
+#time{
+    width: 1300px;
+}
+
+#clientname{
+    width: 1300px;
+}
+
+#number{
+    width: 637px;
+}
+
+#email{
+    width: 637px;
+}
+
+#companyname{
+    width: 1300px;
+}
+
+#identnum{
+    width: 1300px;
+}
+
+#signature{
+    width: 637px;
+}
+
+#date{
+    width: 637px;
+}
